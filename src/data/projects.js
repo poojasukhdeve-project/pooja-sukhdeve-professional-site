@@ -11,6 +11,7 @@ import adidas from "../assets/adidas.png"
 import brfss from "../assets/brfss.png"
 import spyetf from "../assets/spyetf.png"
 import retailiq from "../assets/retailiq.png"
+import loandefault from "../assets/creditrisk.png"
 const projects = [
   {
     title: "RetailIQ – Retail Analytics & Demand Forecasting Dashboard",
@@ -21,6 +22,16 @@ const projects = [
     tech: ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Tailwind CSS", "Vercel"],
     demo: "https://retailiq-hnxcr5qvazmbq45nbq9bar.streamlit.app/",
     github: "https://github.com/poojasukhdeve-project/RetailIQ",
+  },
+
+{
+    title: "Loan Default Intelligence – Explainable Credit-Risk Scorecard",
+    category: "finance",
+    description:
+      "Built an end-to-end credit-risk scoring application on LendingClub loan data (2007–2018), with a React/TypeScript frontend and FastAPI prediction service. Trained and tuned logistic regression and gradient boosting models on a mature-loan cohort with a chronological train/test split to avoid label leakage, then calibrated probabilities and validated them by risk decile. The app returns a custom 300–850 credit score, calibrated default probability, expected-loss estimate, and SHAP-based decision factors with plain-English explanations. Documented limitations, drift, and fairness gaps transparently, and kept demographic fields out of the model.",
+    image: loandefault,
+    tech: ["Python", "FastAPI", "React", "TypeScript", "Vite", "scikit-learn", "SHAP", "Pandas", "Probability Calibration", "Credit Risk Modeling", "Explainable AI (XAI)", "Docker", "Pytest"],
+    github: "https://github.com/poojasukhdeve-project/loan-default-intelligence",
   },
 
     {

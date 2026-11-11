@@ -1,5 +1,14 @@
 const publications = [
   {
+    title: "CareVault: Design and Implementation of a Secure Information Management Prototype for Family Caregiving )",
+    publisher: "22nd EAI International Conference on Computer Science and Education in Computer Science (CSECS 2026), Boston, MA, USA · Springer Nature, LNICST Vol. 725",
+    date: "Oct 19, 2026",
+    description:
+      "Family caregivers supporting individuals with dementia and other chronic conditions often struggle with medical, legal, financial, and identification records scattered across multiple repositories. This paper presents CareVault, a secure information management prototype that centralizes caregiving documentation in a structured, access-controlled repository, built with a React/Next.js frontend and a Supabase-backed PostgreSQL architecture. Role-based access control is enforced through Row Level Security policies, and documents are organized as structured records to support controlled sharing, lifecycle management, and efficient retrieval. The paper covers requirements, data model, security architecture, deployment, and an architectural evaluation based on representative caregiving workflows.",
+    link: "https://doi.org/10.1007/978-3-032-42320-7_30", // add real link if you have
+  },
+
+  {
     title: "Digitally Enabled Infrastructure",
     publisher: "IGI Global, Hershey, Pennsylvania, USA",
     date: "May 11, 2021",

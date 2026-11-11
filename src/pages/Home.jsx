@@ -570,33 +570,27 @@ Live Demo
 <div className="bg-white/10 backdrop-blur-lg border border-white/20 p-6 rounded-xl hover:scale-105 transition">
 
 <h3 className="text-2xl font-bold mb-2">
-AI-Powered Restaurant Analytics Dashboard
+Loan Default Intelligence - Credit-Risk 
 </h3>
 
 <p className="text-gray-300 mb-4">
-AI-powered analytics dashboard for restaurant trend analysis, 
-customer insights, and intelligent recommendations using Flask, 
-Hugging Face LLM API, Chart.js, and interactive data visualization.
+"Explainable credit-risk scorecard trained on LendingClub loan data, 
+returning a calibrated default probability, expected loss, and SHAP-based 
+decision factors using React, FastAPI, and scikit-learn.",
 </p>
 
 <p className="text-sm text-gray-400 mb-4">
-Python • Flask • NLP • Chart.js
+Python • FastAPI • React • scikit-learn • SHAP
 </p>
 
 <div className="flex gap-4">
 <a
-href="https://github.com/poojasukhdeve-project/ai-restaurant-analytics-dashboard"
+href="https://github.com/poojasukhdeve-project/loan-default-intelligence"
 className="px-4 py-2 bg-white text-black rounded"
 >
 GitHub
 </a>
 
-<a
-href="https://ai-restaurant-analytics-dashboard.onrender.com/"
-className="px-4 py-2 border border-white rounded"
->
-Live Demo
-</a>
 </div>
 </div>
 
@@ -812,8 +806,22 @@ View Full Experience →
           </p>
 
         </div>
-
         {/* ITEM 2 */}
+        <div className="relative">
+
+          <div className="absolute -left-[34px] top-2 w-5 h-5 bg-pink-400 rounded-full border-4 border-purple-700"></div>
+
+          <h4 className="text-lg font-bold leading-snug mb-2">
+           Springer Nature Publication – Conference Paper (2026)
+          </h4>
+
+          <p className="text-gray-300 text-sm leading-7">
+            CareVault: a secure information management prototype for family caregiving, published in EAI CSECS 2026 proceedings (LNICST Vol. 725).
+          </p>
+
+        </div>
+
+        {/* ITEM 3 */}
         <div className="relative">
 
           <div className="absolute -left-[34px] top-2 w-5 h-5 bg-pink-400 rounded-full border-4 border-purple-700"></div>
@@ -828,20 +836,6 @@ View Full Experience →
 
         </div>
 
-        {/* ITEM 3 */}
-        <div className="relative">
-
-          <div className="absolute -left-[34px] top-2 w-5 h-5 bg-pink-400 rounded-full border-4 border-purple-700"></div>
-
-          <h4 className="text-lg font-bold leading-snug mb-2">
-            IGI Global Publication – Chapter 11
-          </h4>
-
-          <p className="text-gray-300 text-sm leading-7">
-            Research on transformational change in digital built environments.
-          </p>
-
-        </div>
 
       </div>
     </div>
