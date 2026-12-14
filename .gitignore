@@ -39,3 +39,5 @@ coverage/
 # optional: lock files (keep ONE only)
 # package-lock.json
 # yarn.lock
+.vercel
+.env*
