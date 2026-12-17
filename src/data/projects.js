@@ -12,6 +12,7 @@ import brfss from "../assets/brfss.png"
 import spyetf from "../assets/spyetf.png"
 import retailiq from "../assets/retailiq.png"
 import loandefault from "../assets/creditrisk.png"
+import flightagent from "../assets/flightagent.png"
 const projects = [
   {
     title: "RetailIQ – Retail Analytics & Demand Forecasting Dashboard",

@@ -654,7 +654,7 @@ WORK EXPERIENCE
 Business Analyst Intern - Team Coordinator
 
 Aperiohub
-Sept 2026 – Ongoing (current role)
+Sept 2026 – Oct 2026
 
 Responsibilities:
 - Coordinate data tracking and reporting across 4 cross-functional workstreams, consolidating deliverables and synthesizing analytical findings to support data-driven project decision-making.
