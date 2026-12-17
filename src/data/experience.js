@@ -3,7 +3,7 @@ export const experiences = [
 {
   role: "Business Analyst Intern - Team Coordinator",
   company: "Aperiohub",
-  duration: "Sept 2026 – Ongoing",
+  duration: "Sept 2026 – Oct 2026",
 
   points: [
     "Coordinate data tracking and reporting across 4 cross-functional workstreams, consolidating deliverables and synthesizing analytical findings to support data-driven project decision-making.",
