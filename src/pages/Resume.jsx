@@ -3,12 +3,12 @@ export default function Resume() {
     {
       title: "Software Engineer",
       icon: "💻",
-      file: "/Software_developer.docx.pdf",
+      file: "/Pooja_Sukhdeve_Software_enggai.pdf",
     },
     {
       title: "Data Analytics",
       icon: "📊",
-      file: "/Data_analytics_resume.pdf",
+      file: "/Pooja_Sukhdeve_Data_analyst.pdf",
     },
     {
       title: "AI/ML Engineer",
