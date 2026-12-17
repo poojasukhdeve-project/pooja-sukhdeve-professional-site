@@ -55,6 +55,18 @@ const projects = [
     github: "https://github.com/poojasukhdeve-project/ai-restaurant-analytics-dashboard",
   },
 
+
+{
+  title: "Flight Data Analyst Agent – AI-Powered Flight Analytics & Evaluation",
+  category: "data",
+  description:
+    "Developed an AI-powered Flight Data Analyst Agent to analyze US domestic flight data (November 2025) using SQL, SQLite, and AI agent workflows. Built an interactive analytics and evaluation dashboard featuring flight data exploration, business metric definitions, SQL query traces, evaluation history, and stakeholder-ready reports. Improved the agent evaluation score from 3/6 to 6/6 with zero regressions by identifying and correcting inconsistencies in metric definitions and refining the analytical playbook. Generated data-driven insights into airline cancellations, on-time performance, and airport-level travel risks.",
+  image: flightagent,
+  tech: ["SQL", "SQLite", "Python", "JavaScript", "Node.js", "HTML", "CSS", "AI Agents", "Agent Evaluation", "Data Analytics", "Netlify"],
+  github: "https://github.com/poojasukhdeve-project/data-analyst-agent-starter",
+  demo: "https://fastidious-douhua-882848.netlify.app/",
+},
+
   {
     title: "Netflix Content Analytics & Visualization Dashboard using Tableau",
     category: "analytics&science",
