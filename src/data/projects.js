@@ -59,7 +59,7 @@ const projects = [
 
 {
   title: "Flight Data Analyst Agent – AI-Powered Flight Analytics & Evaluation",
-  category: "data",
+  category: "analytics&science",
   description:
     "Developed an AI-powered Flight Data Analyst Agent to analyze US domestic flight data (November 2025) using SQL, SQLite, and AI agent workflows. Built an interactive analytics and evaluation dashboard featuring flight data exploration, business metric definitions, SQL query traces, evaluation history, and stakeholder-ready reports. Improved the agent evaluation score from 3/6 to 6/6 with zero regressions by identifying and correcting inconsistencies in metric definitions and refining the analytical playbook. Generated data-driven insights into airline cancellations, on-time performance, and airport-level travel risks.",
   image: flightagent,
